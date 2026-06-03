@@ -1,0 +1,14 @@
+.DS_Store
+
+# Local secrets and env files
+.env*
+flutter_app/config/dev.env.json
+
+# Build output and tool caches
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+*.iml
